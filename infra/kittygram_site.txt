@@ -1,0 +1,5 @@
+IP: 51.250.8.211;
+name_taski: https://taski-ilya.nomorepartiesspace.ru;
+name_kittygram: https://kittygram-ilya.nomorepartiesspace.ru;
+login: kitty_admin;
+password: oeBmbkHFwx4Cy1;
